@@ -1,5 +1,5 @@
-# Pin a recent stable Langflow release
-FROM langflowai/langflow:latest
+# Pinned Langflow release. Bump this tag to upgrade.
+FROM langflowai/langflow:1.9.2
 
 ENV PYTHONUNBUFFERED=1 \
     LANGFLOW_HOST=0.0.0.0 \
